@@ -1,0 +1,8 @@
+C:\Users\foto1\OneDrive\Escritorio\T2\T2_EXPOSICIÓN\T2_EXPOSICIÓN\bin\Debug\T2_EXPOSICIÓN.exe.config
+C:\Users\foto1\OneDrive\Escritorio\T2\T2_EXPOSICIÓN\T2_EXPOSICIÓN\bin\Debug\T2_EXPOSICIÓN.exe
+C:\Users\foto1\OneDrive\Escritorio\T2\T2_EXPOSICIÓN\T2_EXPOSICIÓN\bin\Debug\T2_EXPOSICIÓN.pdb
+C:\Users\foto1\OneDrive\Escritorio\T2\T2_EXPOSICIÓN\T2_EXPOSICIÓN\obj\Debug\T2_EXPOSICIÓN.csproj.AssemblyReference.cache
+C:\Users\foto1\OneDrive\Escritorio\T2\T2_EXPOSICIÓN\T2_EXPOSICIÓN\obj\Debug\T2_EXPOSICIÓN.csproj.CoreCompileInputs.cache
+C:\Users\foto1\OneDrive\Escritorio\T2\T2_EXPOSICIÓN\T2_EXPOSICIÓN\obj\Debug\T2_EXPOSICIÓN.exe
+C:\Users\foto1\OneDrive\Escritorio\T2\T2_EXPOSICIÓN\T2_EXPOSICIÓN\obj\Debug\T2_EXPOSICIÓN.pdb
+C:\Users\foto1\OneDrive\Escritorio\T2\T2_EXPOSICIÓN\T2_EXPOSICIÓN\obj\Debug\T2_EXPOSICIÓN.exe.config
